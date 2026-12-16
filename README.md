@@ -51,7 +51,7 @@
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cmosqueda/cmosqueda/refs/heads/output/output.png" alt="3D GitHub contribution grass" />
+  <img src="https://raw.githubusercontent.com/rocketpuncher1000/rocketpuncher1000/refs/heads/output/output.png" alt="3D GitHub contribution grass" />
 </p>
 
 <table>
